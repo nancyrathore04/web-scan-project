@@ -1,0 +1,9 @@
+[
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "vulnerability_type": "Insecure Direct Object Reference (IDOR)",
+        "vulnerable_input": "id",
+        "description": "Manipulating 'id' returned unique data records for IDs 1, 2, 3.",
+        "remediation": "Implement access control checks to verify the authenticated user is authorized to access the requested object ID."
+    }
+]

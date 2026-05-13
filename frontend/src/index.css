@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+
+:root {
+  --bg: #070a0f;
+  --text: #ece6da;
+  --soft: #cfc6b7;
+  --muted: #a89c87;
+  --display: 'Fraunces', Georgia, serif;
+  --body: 'Chakra Petch', 'Trebuchet MS', sans-serif;
+  --mono: 'Chakra Petch', 'Courier New', monospace;
+  font-family: var(--body);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+background: #ffffff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}

